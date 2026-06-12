@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Notas - IPET 247</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header>
+        <h1>IPET N°247</h1>
+        <p>Consulta de Notas</p>
+    </header>
+
+    <main>
+
+        <h2>Ingresar Datos</h2>
+
+        <input type="text" placeholder="DNI">
+        <br><br>
+
+        <input type="password" placeholder="Contraseña">
+        <br><br>
+
+        <button onclick="mostrarNotas()">Consultar</button>
+
+        <div id="resultado" style="display:none;">
+
+            <h2>Notas</h2>
+
+            <table>
+                <tr>
+                    <th>Materia</th>
+                    <th>Nota</th>
+                </tr>
+
+                <tr>
+                    <td>Matemática</td>
+                    <td>9</td>
+                </tr>
+
+                <tr>
+                    <td>Programación</td>
+                    <td>10</td>
+                </tr>
+
+                <tr>
+                    <td>Lengua</td>
+                    <td>8</td>
+                </tr>
+            </table>
+
+        </div>
+
+        <br>
+
+        <a href="../index.html">Volver al Inicio</a>
+
+    </main>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>
